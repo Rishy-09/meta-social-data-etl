@@ -1,5 +1,11 @@
 ﻿# Meta Social Data ETL
 
+![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-JSONB-4169E1?logo=postgresql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-Compatible-3FCF8E?logo=supabase&logoColor=white)
+![License](https://img.shields.io/github/license/Rishy-09/meta-social-data-etl)
+![Last Commit](https://img.shields.io/github/last-commit/Rishy-09/meta-social-data-etl)
+
 A Python ETL pipeline for transforming Facebook and Instagram data exports into structured, queryable PostgreSQL datasets.
 
 The pipeline preserves original JSON payloads in PostgreSQL `JSONB`, normalizes common social-data entities into dedicated tables, and includes a reproducible synthetic dataset for end-to-end testing.
