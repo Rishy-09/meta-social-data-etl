@@ -1,0 +1,23 @@
+[
+  {
+    "external_id": "ig_post_001",
+    "caption": "Built a small ML model today. Training loss finally went down.",
+    "post_type": "photo",
+    "created_time": "2026-05-28T14:17:22.520260+00:00",
+    "media_uri": "media/posts/ml_model.jpg"
+  },
+  {
+    "external_id": "ig_post_002",
+    "caption": "Working on a Neo4j email similarity graph prototype.",
+    "post_type": "carousel",
+    "created_time": "2026-06-05T14:17:22.520260+00:00",
+    "media_uri": "media/posts/neo4j_graph.jpg"
+  },
+  {
+    "external_id": "ig_post_003",
+    "caption": "Late night debugging but finally fixed the parser.",
+    "post_type": "story",
+    "created_time": "2026-06-14T14:17:22.520260+00:00",
+    "media_uri": "media/stories/debugging.png"
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "post_external_id": "ig_post_001",
+    "commenter_name": "Aman",
+    "comment_text": "Bro this looks solid!",
+    "created_time": "2026-05-29T14:17:22.520260+00:00"
+  },
+  {
+    "post_external_id": "ig_post_002",
+    "commenter_name": "Riya",
+    "comment_text": "Graph DB project?",
+    "created_time": "2026-06-06T14:17:22.520260+00:00"
+  },
+  {
+    "post_external_id": "ig_post_003",
+    "commenter_name": "Kunal",
+    "comment_text": "Parser errors are the worst.",
+    "created_time": "2026-06-15T14:17:22.520260+00:00"
+  }
+]
